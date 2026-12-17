@@ -1,5 +1,9 @@
 ## Change Log
 
+#### [v8.3.0](https://github.com/aplazame/prestashop/tree/v8.3.0) (2026-12-17)
+
+* [ADD] Open fee widget option.
+
 #### [v8.2.1](https://github.com/aplazame/prestashop/tree/v8.2.1) (2025-12-17)
 
 * [FIX] PrestaShop 9 deprecated function.
