@@ -8,9 +8,6 @@ on:
 env:
   FOLDER: "dist"
   CODE_SOURCE_DEFAULT: "aplazame"
-  AWS_REGION: 'eu-central-1'
-  AWS_ACCOUNT: '666356151544'
-
 
 permissions:
   contents: read
